@@ -1,0 +1,33 @@
+*{
+	max-width: 100%;
+}
+
+body {
+	width: 100%;
+}
+
+.flex-class {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header {
+	height: 100px;
+	padding: 1% 10%;
+	background-color: red;
+}
+
+header img {
+	height: 70px;
+	width: 175px;
+}
+
+.header-right {
+	width: 50%;
+}
+
+.header-right a{
+	text-decoration: none;
+	color: black;
+}
